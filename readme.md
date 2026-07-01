@@ -109,6 +109,8 @@
 - [yocto-check-layer](https://git.yoctoproject.org/cgit.cgi/poky/plain/scripts/yocto-check-layer) - Checks layer in a potentially contaminated environment.
 - [yocto-check-layer-wrapper](https://git.yoctoproject.org/cgit.cgi/poky/plain/scripts/yocto-check-layer-wrapper) - Checks layer in a clean environment.
 - [oelint-adv](https://github.com/priv-kweihmann/oelint-adv): Linter for bitbake-recipes.
+- [yocto-lens](https://github.com/prashantdivate/yocto-lens) - yocto-lens is a lightning-fast, terminal-based Static Code Analysis, Style Review, and Recipe Health Auditing engine built specifically for Yocto Project and OpenEmbedded layers.
+- [VulnTrack](https://github.com/prashantdivate/VulnTrack) - Browser-based Yocto CVE dashboard for analyzing cve-summary.json, reviewing embedded Linux vulnerabilities, and exporting HTML/PDF security reports.
 
 ## Documentation
 
